@@ -1,0 +1,96 @@
+<svg width="100%" viewBox="0 0 680 620" xmlns="http://www.w3.org/2000/svg">
+
+  <circle cx="340" cy="300" r="240" fill="#1A7F5A" opacity="0.12"/>
+  <circle cx="340" cy="300" r="200" fill="#1A7F5A" opacity="0.08"/>
+
+  <!-- Passeport principal -->
+  <rect x="220" y="150" width="180" height="260" rx="12" fill="#1A7F5A"/>
+  <rect x="230" y="160" width="160" height="240" rx="8" fill="#1d9068"/>
+  <rect x="245" y="180" width="130" height="2" rx="1" fill="#F5A623" opacity="0.9"/>
+  <rect x="245" y="190" width="90" height="2" rx="1" fill="white" opacity="0.3"/>
+
+  <!-- Photo passeport -->
+  <rect x="255" y="205" width="55" height="65" rx="4" fill="white" opacity="0.15"/>
+  <circle cx="282" cy="225" r="18" fill="white" opacity="0.25"/>
+  <rect x="262" y="248" width="41" height="14" rx="2" fill="white" opacity="0.15"/>
+
+  <!-- Lignes infos -->
+  <rect x="320" y="212" width="55" height="5" rx="2" fill="white" opacity="0.35"/>
+  <rect x="320" y="224" width="40" height="4" rx="2" fill="white" opacity="0.25"/>
+  <rect x="320" y="234" width="48" height="4" rx="2" fill="white" opacity="0.25"/>
+
+  <!-- MRZ -->
+  <rect x="240" y="290" width="140" height="2" rx="1" fill="#F5A623" opacity="0.5"/>
+  <rect x="240" y="300" width="140" height="5" rx="2" fill="white" opacity="0.12"/>
+  <rect x="240" y="312" width="140" height="5" rx="2" fill="white" opacity="0.12"/>
+  <rect x="240" y="324" width="140" height="5" rx="2" fill="white" opacity="0.12"/>
+
+  <text x="310" y="280" text-anchor="middle" font-size="9" fill="#F5A623" font-weight="600" font-family="sans-serif">MyPassNow</text>
+
+  <!-- Badge Private Service Agency -->
+  <g transform="translate(370, 148)">
+    <rect x="-85" y="0" width="115" height="24" rx="12" fill="#F5A623"/>
+    <circle cx="-68" cy="12" r="5" fill="white" opacity="0.9"/>
+    <text x="-20" y="16" text-anchor="middle" font-size="8" fill="white" font-weight="700" font-family="sans-serif">Private Service Agency</text>
+  </g>
+
+  <!-- Tampon ESTA -->
+  <g transform="translate(130, 190)">
+    <circle r="46" fill="#F5A623" opacity="0.12" stroke="#F5A623" stroke-width="2"/>
+    <circle r="36" fill="none" stroke="#F5A623" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <text x="0" y="-8" text-anchor="middle" font-size="10" fill="#F5A623" font-weight="700" font-family="sans-serif">ESTA</text>
+    <text x="0" y="6" text-anchor="middle" font-size="8" fill="#1A7F5A" font-weight="600" font-family="sans-serif">USA</text>
+    <text x="0" y="20" text-anchor="middle" font-size="7" fill="#1A7F5A" font-family="sans-serif">En cours</text>
+  </g>
+
+  <!-- Tampon eVisitor -->
+  <g transform="translate(530, 230)">
+    <circle r="42" fill="#1A7F5A" opacity="0.12" stroke="#1A7F5A" stroke-width="2"/>
+    <circle r="33" fill="none" stroke="#1A7F5A" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <text x="0" y="-8" text-anchor="middle" font-size="9" fill="#1A7F5A" font-weight="700" font-family="sans-serif">eVisitor</text>
+    <text x="0" y="6" text-anchor="middle" font-size="8" fill="#1A7F5A" font-weight="600" font-family="sans-serif">AUS</text>
+    <text x="0" y="19" text-anchor="middle" font-size="7" fill="#1A7F5A" font-family="sans-serif">En cours</text>
+  </g>
+
+  <!-- Floating card ESTA -->
+  <g transform="translate(88, 325)">
+    <rect width="148" height="52" rx="10" fill="white" stroke="#1A7F5A" stroke-width="1.5"/>
+    <text x="12" y="20" font-size="10" fill="#1A7F5A" font-weight="600" font-family="sans-serif">ESTA — USA</text>
+    <rect x="12" y="28" width="60" height="4" rx="2" fill="#1A7F5A" opacity="0.15"/>
+    <rect x="88" y="20" width="48" height="18" rx="9" fill="#1A7F5A"/>
+    <text x="112" y="33" text-anchor="middle" font-size="8" fill="white" font-weight="600" font-family="sans-serif">Vérifié</text>
+  </g>
+
+  <!-- Floating card ETA UK -->
+  <g transform="translate(448, 325)">
+    <rect width="148" height="52" rx="10" fill="white" stroke="#1A7F5A" stroke-width="1.5"/>
+    <text x="12" y="20" font-size="10" fill="#1A7F5A" font-weight="600" font-family="sans-serif">ETA — UK</text>
+    <rect x="12" y="28" width="55" height="4" rx="2" fill="#1A7F5A" opacity="0.15"/>
+    <rect x="88" y="20" width="48" height="18" rx="9" fill="#F5A623"/>
+    <text x="112" y="33" text-anchor="middle" font-size="8" fill="white" font-weight="600" font-family="sans-serif">En cours</text>
+  </g>
+
+  <!-- Floating card NZeTA -->
+  <g transform="translate(220, 448)">
+    <rect width="155" height="52" rx="10" fill="white" stroke="#1A7F5A" stroke-width="1.5"/>
+    <text x="12" y="20" font-size="10" fill="#1A7F5A" font-weight="600" font-family="sans-serif">NZeTA — NZ</text>
+    <rect x="12" y="28" width="65" height="4" rx="2" fill="#1A7F5A" opacity="0.15"/>
+    <rect x="95" y="20" width="48" height="18" rx="9" fill="#1A7F5A"/>
+    <text x="119" y="33" text-anchor="middle" font-size="8" fill="white" font-weight="600" font-family="sans-serif">Vérifié</text>
+  </g>
+
+  <!-- Avion -->
+  <g transform="translate(490, 148) rotate(-30)">
+    <path d="M0,0 L30,-8 L35,0 L30,8 Z" fill="#F5A623" opacity="0.5" fill-rule="evenodd"/>
+    <path d="M15,-4 L22,-14 L28,-12 L20,0 Z" fill="#F5A623" opacity="0.35" fill-rule="evenodd"/>
+    <path d="M10,4 L16,14 L22,12 L16,0 Z" fill="#F5A623" opacity="0.35" fill-rule="evenodd"/>
+  </g>
+
+  <!-- Points décoratifs -->
+  <circle cx="158" cy="435" r="5" fill="#F5A623" opacity="0.35"/>
+  <circle cx="522" cy="415" r="4" fill="#1A7F5A" opacity="0.35"/>
+  <circle cx="478" cy="155" r="6" fill="#F5A623" opacity="0.25"/>
+  <circle cx="148" cy="275" r="4" fill="#1A7F5A" opacity="0.25"/>
+  <circle cx="558" cy="335" r="3" fill="#F5A623" opacity="0.4"/>
+
+</svg>
